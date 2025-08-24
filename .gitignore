@@ -1,0 +1,7 @@
+# Visual Studio temporary files, build results, and hidden folders
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.pdb
